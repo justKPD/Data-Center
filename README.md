@@ -1,10 +1,10 @@
 # THD Data Center Simulator: True Hybrid Architecture with Deep AI
 
-## 🏗️ Overview
+##  Overview
 
 A comprehensive **data center network simulator** that models the **Technische Hochschule Darmstadt (THD) Lehrrechenzentrum** with advanced networking architectures and cutting-edge AI solutions. This project simulates and benchmarks three different network topologies with integrated machine learning models for enhanced performance and resilience.
 
-### ✨ Key Features
+### Key Features
 
 - **True Hybrid Architecture**: Fat-Tree topology within rooms + Jellyfish overlay between rooms
 - **4 Deep AI Solutions**: Integrated machine learning models for intelligent network management
@@ -15,7 +15,7 @@ A comprehensive **data center network simulator** that models the **Technische H
 
 ---
 
-## 🎯 Project Architecture
+##  Project Architecture
 
 ### Physical Infrastructure (From THD Lehrrechenzentrum)
 
@@ -46,7 +46,7 @@ Hybrid topology enhanced with **4 integrated Deep AI Solutions**:
 
 ---
 
-## 🤖 AI Solutions
+## Solutions
 
 ### 1️⃣ **Predictive Cable Maintenance** (AI Solution 1)
 Proactive cable failure prevention using multi-layer health assessment.
@@ -58,9 +58,9 @@ Proactive cable failure prevention using multi-layer health assessment.
 - Time-series anomaly detection
 
 **Performance**:
-- ✅ 65% reduction in unexpected cable failures
-- ✅ 40% reduction in maintenance costs
-- ✅ 50% improvement in cable lifespan
+- 65% reduction in unexpected cable failures
+-  40% reduction in maintenance costs
+- 50% improvement in cable lifespan
 
 ### 2️⃣ **Dynamic Power Management** (AI Solution 2)
 Reinforcement learning for intelligent power and thermal optimization.
@@ -72,10 +72,10 @@ Reinforcement learning for intelligent power and thermal optimization.
 - Peak-shaving demand response scheduler
 
 **Performance**:
-- ✅ 25-30% reduction in power consumption
-- ✅ 15-20% reduction in cooling costs
-- ✅ 20% peak demand reduction
-- ✅ Maintained SLA compliance (100% availability)
+-  25-30% reduction in power consumption
+-  15-20% reduction in cooling costs
+-  20% peak demand reduction
+- Maintained SLA compliance (100% availability)
 
 ### 3️⃣ **Self-Healing Network** (AI Solution 3)
 AI-powered automatic failure detection and recovery with sub-second resilience.
@@ -87,10 +87,10 @@ AI-powered automatic failure detection and recovery with sub-second resilience.
 - Recovery orchestration for multi-failure scenarios
 
 **Performance**:
-- ✅ 99.95% network availability (from 99.5%)
-- ✅ <3 second recovery for single failures
-- ✅ <10 second recovery for multiple failures
-- ✅ 85% reduction in downtime costs
+-  99.95% network availability (from 99.5%)
+-  <3 second recovery for single failures
+-  <10 second recovery for multiple failures
+- 85% reduction in downtime costs
 
 ### 4️⃣ **Traffic-Aware Network Resilience** (AI Solution 4)
 Addresses spine-leaf problems through intelligent traffic management and scheduling.
@@ -102,10 +102,10 @@ Addresses spine-leaf problems through intelligent traffic management and schedul
 - AI/ML workload mismatches → Traffic-aware scheduling
 
 **Performance**:
-- ✅ 40% improvement in link utilization balance
-- ✅ 70% reduction in spine failure impact
-- ✅ 60% reduction in TCP incast events
-- ✅ 30% throughput improvement for AI/ML workloads
+-  40% improvement in link utilization balance
+-  70% reduction in spine failure impact
+-  60% reduction in TCP incast events
+- 30% throughput improvement for AI/ML workloads
 
 ---
 
@@ -142,7 +142,7 @@ The simulator tracks and compares metrics across three configurations:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 Data-Center/
@@ -162,8 +162,6 @@ Data-Center/
 ```
 
 ---
-
-## 🚀 Quick Start
 
 ### Prerequisites
 - Python 3.8+
@@ -205,7 +203,7 @@ python3 thd_final_simulator.py
 
 ---
 
-## 📈 Performance Comparison
+##  Performance Comparison
 
 ### Topology Comparison (5-Year Simulation)
 
@@ -219,7 +217,7 @@ python3 thd_final_simulator.py
 
 ---
 
-## 🔬 Research Foundation
+##  Research Foundation
 
 This simulator is built on peer-reviewed research and industry best practices:
 
@@ -232,7 +230,7 @@ See [REFERENCES.md](REFERENCES.md) for detailed academic and industry references
 
 ---
 
-## 🛠️ Technical Details
+## Technical Details
 
 ### AI Model Components
 
@@ -258,7 +256,7 @@ Each AI solution is a fully implemented working model with:
 
 ---
 
-## 📊 Key Findings
+##  Key Findings
 
 ### Why Hybrid+AI Outperforms
 
@@ -281,7 +279,7 @@ Each AI solution is a fully implemented working model with:
 
 ---
 
-## 📝 Configuration
+##  Configuration
 
 ### Customizable Parameters
 
@@ -308,7 +306,7 @@ LEAVES_PER_ROOM = 3
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 This project simulates a real university data center. Contributions that enhance accuracy, add new AI solutions, or improve performance metrics are welcome.
 
@@ -321,20 +319,20 @@ This project simulates a real university data center. Contributions that enhance
 
 ---
 
-## 📜 License
+## License
 
 This simulator and associated documentation are provided for educational and research purposes within the Technische Hochschule Darmstadt context.
 
 ---
 
-## 👥 Authors & Credits
+##  Authors & Credits
 
 - **Simulator Framework**: THD Data Center Research Team
 - **Real Specifications**: THD Lehrrechenzentrum architecture and operations team
 
 ---
 
-## 📞 Support & Questions
+##  Support & Questions
 
 For questions about:
 - **Simulation mechanics**: Review thd_final_simulator.py comments
@@ -343,7 +341,7 @@ For questions about:
 
 ---
 
-## 🔗 Quick Links
+##  Quick Links
 
 - [Academic & Industry References](REFERENCES.md)
 - [AI Solutions Code](ai_models/)
