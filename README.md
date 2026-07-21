@@ -2,7 +2,7 @@
 
 ##  Overview
 
-A comprehensive **data center network simulator** that models the **Technische Hochschule Darmstadt (THD) Lehrrechenzentrum** with advanced networking architectures and cutting-edge AI solutions. This project simulates and benchmarks three different network topologies with integrated machine learning models for enhanced performance and resilience.
+A comprehensive **data center network simulator** that models the **Technische Hochschule Deggendorf (THD) Lehrrechenzentrum** with advanced networking architectures and cutting-edge AI solutions. This project simulates and benchmarks three different network topologies with integrated machine learning models for enhanced performance and resilience.
 
 ### Key Features
 
@@ -321,7 +321,7 @@ This project simulates a real university data center. Contributions that enhance
 
 ## License
 
-This simulator and associated documentation are provided for educational and research purposes within the Technische Hochschule Darmstadt context.
+This simulator and associated documentation are provided for educational and research purposes within the Technische Hochschule Deggendorf context.
 
 ---
 
